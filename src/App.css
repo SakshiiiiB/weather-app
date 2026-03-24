@@ -1,0 +1,30 @@
+body{
+  font-family: Arial;
+  background:#eee;
+}
+
+.container{
+  text-align:center;
+  margin-top:100px;
+}
+
+input{
+  padding:10px;
+  width:200px;
+}
+
+button{
+  padding:10px 15px;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+.weather-card{
+  margin-top:20px;
+  background:#9fb2cf;
+  padding:30px;
+  width:300px;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius:10px;
+}
